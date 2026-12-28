@@ -131,6 +131,40 @@ article,article:hover{background:#fbf8ef;color:#26302b;border-radius:30px;paddin
 .spark{position:fixed;left:50%;top:50%;width:8px;height:8px;border-radius:50%;background:#e5c158;z-index:12;pointer-events:none;animation:burst 1.3s ease-out forwards}
 @keyframes burst{to{translate:var(--x) var(--y);opacity:0;scale:.2}}
 .sky{display:block;width:100%;max-width:520px;margin:30px auto -70px;fill:#d9bd7a66;stroke:#8a6a1c;stroke-width:2}
+
+/* Premium CSS 3D upgrade */
+#cover{perspective:1400px;overflow:hidden}
+#cover::before{position:relative;z-index:1;margin:0 18px 2px;font-size:clamp(38px,9vw,58px);text-shadow:0 3px 0 #fff,0 8px 20px #8b6b2733}
+#cover .env{width:min(86vw,390px);height:250px;margin:18px 0 8px;perspective:1200px;transform-style:preserve-3d;filter:drop-shadow(0 28px 24px #122b2440);animation:envFloat 5s ease-in-out infinite}
+#cover .env>*{position:absolute;display:block}
+#cover .env .back{inset:0;background:linear-gradient(145deg,#f4dfad,#b9914d);border:1px solid #fff0c5;border-radius:8px;box-shadow:inset 0 0 0 5px #d2b16e,inset 0 0 0 7px #fff0c5;transform:translateZ(-2px)}
+#cover .env .card{left:6%;right:6%;top:12px;height:218px;z-index:1;padding:28px 12px;background:linear-gradient(145deg,#fffdf6,#f2e8d1);border:1px solid #d5bd83;border-radius:5px;color:#26302b;box-shadow:0 10px 25px #3b2d172c;transform:translateZ(2px);transition:transform 1.25s cubic-bezier(.2,.8,.2,1) .2s}
+#cover .env .card h3{font-size:25px;color:#8a6a1c}
+#cover .env .pocket{inset:0;z-index:2;background:linear-gradient(135deg,#f1dba8,#c4a263);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);filter:drop-shadow(0 -2px 2px #8a6a1c55);transform:translateZ(8px)}
+#cover .env .flap{inset:0 0 40%;z-index:3;background:linear-gradient(160deg,#f9e9bd,#c5a15d);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transform:translateZ(12px) rotateX(0);backface-visibility:visible;transition:transform 1s cubic-bezier(.2,.7,.2,1) .25s,z-index 0s .8s;filter:drop-shadow(0 5px 3px #6f542544)}
+#cover .env .seal{display:grid;place-items:center;left:calc(50% - 37px);top:105px;width:74px;height:74px;z-index:4;border-radius:50%;border:5px double #fff0c5;background:radial-gradient(circle at 32% 25%,#f7df98,#9b7024 72%);color:#fffdf2;font:italic 23px "Cormorant Garamond",serif;box-shadow:inset 0 2px 8px #fff8,0 8px 18px #4b351b66;transform:translateZ(20px);transition:opacity .45s,transform .55s;animation:sealPulse 2.2s ease-in-out infinite}
+#cover .env.open .flap{transform:translateZ(12px) rotateX(180deg);z-index:0}
+#cover .env.open .card{transform:translateY(-145px) translateZ(38px) rotateX(4deg)}
+#cover .env.open .seal{opacity:0;transform:translateZ(25px) scale(1.7) rotate(30deg);pointer-events:none}
+@keyframes envFloat{50%{transform:translateY(-8px) rotateX(2deg)}}
+@keyframes sealPulse{50%{box-shadow:inset 0 2px 8px #fff8,0 8px 18px #4b351b66,0 0 0 9px #d9b76c22}}
+#cover>div:last-child{position:relative;z-index:1;font-size:24px;color:#73571e;text-shadow:0 1px #fff}
+#hero{transform-style:preserve-3d;perspective:1000px}
+#hero .crest{filter:drop-shadow(0 12px 8px #8a6a1c22);transform:translateZ(28px)}
+#hero .name{transform:translateZ(35px);text-shadow:0 2px 0 #fff5,0 7px 0 #b8953a22,0 15px 24px #6b4c1c30}
+#hero .urdu,#hero p,#hero .btn{position:relative;transform:translateZ(16px)}
+section{transform-style:preserve-3d}
+section h2{position:relative;text-shadow:0 2px 0 #fff8,0 7px 18px #7a5c1a24}
+article{transform:perspective(1000px) rotateX(1deg) translateZ(0);transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+article:hover{transform:perspective(1000px) rotateX(3deg) rotateY(-2deg) translateY(-8px) translateZ(18px);box-shadow:0 28px 50px #7a5c1a33,0 0 0 1px #d9b650}
+article h3,article .urdu,article p,article .btn{transform:translateZ(12px)}
+.btn{box-shadow:0 5px 0 #0002,0 10px 20px #00000012;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px) translateZ(8px);box-shadow:0 8px 0 #0002,0 15px 25px #0002}
+.count div{box-shadow:0 10px 20px #7a5c1a18,inset 0 1px #fff;transform:perspective(500px) rotateX(4deg)}
+.tabs .btn[aria-pressed=true]{box-shadow:0 5px 0 #9d884d,0 12px 20px #0002}
+@media(max-width:480px){#cover .env{height:220px}#cover .env .card{height:195px;padding-top:22px}#cover .env.open .card{transform:translateY(-125px) translateZ(32px) rotateX(4deg)}#hero .name{white-space:normal}}
+@media(prefers-reduced-motion:reduce){#cover .env{animation:none}#cover .env .seal{animation:none}article,.btn{transition:none}}
+
 </style>
 </head>
 <body class="locked">

@@ -234,6 +234,75 @@ section h2 .foil{animation:goldSweep 5.5s ease-in-out infinite}
 @media(hover:hover){article:hover{transform:perspective(900px) rotateX(2deg) rotateY(-1deg) translateY(-7px);box-shadow:0 26px 44px #000b,0 0 22px #d8b15e22}}
 @media(prefers-reduced-motion:reduce){.petal,.dust,.count div,#hero .crest,#hero .urdu,#hero>p,#hero #date,#hero #cal{animation:none!important}}
 
+
+/* Refined black, oxblood and antique-gold art direction */
+:root{--em:#09080a;--em2:#251019;--gold:#d8b66a;--iv:#f6eedf}
+html{scroll-behavior:smooth}
+body{background:#09080a;color:#f6eedf;letter-spacing:.015em}
+main{background:radial-gradient(ellipse at 50% 8%,#3a1724 0,transparent 38%),linear-gradient(180deg,#0b090b,#160b11 48%,#09080a)}
+section,section.light{background:transparent;color:#f6eedf}
+section{padding:clamp(64px,9vw,104px) 22px}
+section.light{background:linear-gradient(135deg,#1a0d13eF,#321522eF 55%,#160b11ef);border-block:1px solid #d8b66a44}
+h2{font-size:clamp(42px,7vw,62px);letter-spacing:.01em}
+#cover{background:radial-gradient(ellipse at 50% 36%,#4a1b2c 0,#211019 42%,#080709 100%);backdrop-filter:blur(2px)}
+#cover::before{font-size:clamp(42px,9vw,68px);line-height:1.05;color:#e6c982;letter-spacing:.01em}
+#cover .env{margin:26px 0 12px;filter:drop-shadow(0 28px 35px #000b)}
+#cover .env .back{background:linear-gradient(145deg,#4c1b2d,#170b12);border-color:#d8b66a;box-shadow:inset 0 0 0 5px #542034,inset 0 0 0 7px #d8b66a}
+#cover .env .card{background:linear-gradient(145deg,#fff9eb,#ead9b6);border-color:#d8b66a}
+#cover .env .pocket{background:linear-gradient(135deg,#70283f,#2a101a)}
+#cover .env .flap{background:linear-gradient(160deg,#8d3b50,#451525)}
+#cover .env .seal{background:radial-gradient(circle at 30% 25%,#f6e2a5,#b17d2d 72%);box-shadow:inset 0 2px 8px #fff8,0 8px 22px #0008}
+#cover>div:last-child{font:italic 17px "Cormorant Garamond",serif;letter-spacing:.12em;text-transform:uppercase;color:#e9d8b7}
+#cover .door{border-radius:0;border-width:0 1px;background:linear-gradient(90deg,#10090d,#29111b 50%,#10090d);box-shadow:inset 0 0 0 1px #d8b66a44}
+#hero{padding:72px 22px 84px;min-height:90svh;display:flex;flex-direction:column;align-items:center;justify-content:center;isolation:isolate}
+#hero:before{content:"";position:absolute;inset:18px 14px;border:1px solid #d8b66a88;border-radius:240px 240px 18px 18px;pointer-events:none;z-index:-1}
+#hero:after{content:"";position:absolute;inset:28px 24px;border:1px solid #d8b66a33;border-radius:230px 230px 12px 12px;pointer-events:none;z-index:-1}
+#hero .crest{max-width:330px;margin:0 auto -12px;fill:#351522;stroke:#d8b66a}
+#hero .urdu{font-size:22px;color:#e9d8b7;margin:12px 0 20px}
+#hero>p{max-width:650px;color:#e4d5c2;font:italic 19px/1.7 "Cormorant Garamond",serif}
+#hero h1{margin:8px 0 14px}
+#hero .name{font-size:clamp(48px,11vw,88px);line-height:1.2;white-space:normal}
+#hero .serif{font:italic 23px "Cormorant Garamond",serif;color:#d8b66a;margin:8px}
+#hero #date{font:italic 24px "Cormorant Garamond",serif;color:#f1dfbd;margin:16px 0}
+#hero .btn{margin-top:8px}
+.orn{margin:14px 0 26px;color:#d8b66a}
+.orn:before,.orn:after{width:clamp(52px,13vw,120px);background:linear-gradient(90deg,transparent,#d8b66a,transparent)}
+.count{gap:clamp(7px,2vw,18px);flex-wrap:wrap;margin:28px auto 4px}
+.count div{width:clamp(65px,16vw,92px);padding:15px 4px 12px;border-radius:48px 48px 12px 12px;background:linear-gradient(160deg,#3a1927,#170c12);border:1px solid #c59b50;box-shadow:inset 0 1px #fff2,0 12px 28px #0007}
+.count b{font-size:clamp(30px,6vw,42px);color:#f0d58f}
+#events{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px;max-width:1100px;margin:30px auto}
+#events article{width:100%;max-width:none;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:38px 22px;background:radial-gradient(ellipse at 50% 0,#57253a,#24111a 72%);border:1px solid #c59b50;border-radius:160px 160px 18px 18px;outline:1px solid #d8b66a33;outline-offset:-8px;box-shadow:0 20px 40px #0008}
+#events article:before{height:2px;background:linear-gradient(90deg,transparent,#f8e6b3,#b88635,transparent)}
+#events article h3{font-size:34px;color:#f0d58f;margin:14px 0}
+#events article p{color:#f1e4d0;line-height:1.8}
+#events article .urdu{font-size:23px;color:#f3dfc1}
+#events article .btn{margin-top:8px}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:24px auto}
+.tabs .btn{font-size:13px;padding:9px 16px}
+.pill{background:#4a1d2d;border-color:#c59b50;color:#f4dfb3}
+.vibe{background:#3c1827;border:1px solid #a77d3e;color:#f4dfb3}
+#rsvp{max-width:440px;margin:24px auto;padding:26px;border:1px solid #c59b50;border-radius:20px;background:#26111a}
+#rsvp input,#rsvp select{width:100%;background:#f7efdf;color:#211017;border:1px solid #c59b50;border-radius:9px}
+.btn{border-radius:999px;background:linear-gradient(135deg,#f2d995,#bd8e3e);border:1px solid #f7e4ae;color:#1b0d13;font-weight:600;letter-spacing:.025em;padding:12px 22px;box-shadow:0 4px 0 #70491d,0 10px 22px #0005}
+.btn:hover{filter:brightness(1.08);transform:translateY(-3px)}
+#love{background:#351421;color:#f4dfb3;border:1px solid #c49a4b}
+#bar{height:3px}
+.flower{opacity:.55;stroke:#d8b66a;fill:#7b304255}
+#hero .flower{display:block;width:105px;opacity:.45}
+#hero .flower.tl{top:12px;left:10px}
+#hero .flower.br{bottom:12px;right:10px}
+#sound{display:none!important}
+@media(max-width:600px){
+  #hero{padding:64px 26px 72px;min-height:85svh}
+  #hero:before{inset:12px 9px}
+  #hero:after{inset:21px 17px}
+  #hero>p{font-size:17px}
+  #events{grid-template-columns:1fr;max-width:390px}
+  #events article{min-height:320px}
+  section{padding:62px 18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#hero .crest{animation:none}}
+
 </style>
 </head>
 <body class="locked">
@@ -276,7 +345,6 @@ section h2 .foil{animation:goldSweep 5.5s ease-in-out infinite}
   <h2 class="foil" data-couple></h2><p>We look forward to celebrating with you.</p>
 </section>
 </main>
-<button class="btn" id="sound" aria-pressed="false">Sound off</button>
 <script>
 // Edit everything here. Phone format: 923001234567
 const CONFIG={groom:"Dr. Usman Rafi",bride:"Dr. Noor-ul-Ain",date:"2027-01-04T18:00:00+05:00",
@@ -306,6 +374,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.targe
 const watch=()=>document.querySelectorAll("section").forEach(s=>io.observe(s));
 document.querySelectorAll("section").forEach(s=>s.insertAdjacentHTML("beforeend",flower("tl")+flower("br")));
 $("seal").onclick=()=>{
+  startWelcomeSound();
   $("env").classList.add("open");
   if(!still){for(let i=0;i<8;i++){const p=document.createElement("i");p.className="petal";p.style.left=Math.random()*100+"vw";p.style.animationDelay=Math.random()*9+"s";p.style.scale=.6+Math.random()*.7;document.body.append(p)}}
   setTimeout(()=>{$("cover").classList.add("gone");document.body.classList.remove("locked");$("main").inert=false;$("hero").classList.add("shown");watch()},still?0:900);
@@ -334,12 +403,29 @@ for(const [n,p] of contacts)$("who").add(new Option(n,p));
 $("rsvp").hidden=false;$("soon").hidden=true;
 $("rsvp").onsubmit=e=>{e.preventDefault();window.open(`https://wa.me/${$("who").value}?text=`+encodeURIComponent(`Assalamualaikum, this is ${$("guest").value}. ${$("answer").value} at the wedding of ${couple}.`),"_blank","noopener")};
 if(!still)addEventListener("scroll",()=>document.querySelectorAll("section").forEach(e=>e.style.setProperty("--py",e.getBoundingClientRect().top*.08+"px")),{passive:true});
-let ctx,on=false;
-$("sound").onclick=()=>{
-  if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();const g=ctx.createGain();g.gain.value=.015;g.connect(ctx.destination);[196,246.9,293.7].forEach(f=>{const o=ctx.createOscillator();o.frequency.value=f;o.connect(g);o.start()})}
-  on=!on;on?ctx.resume():ctx.suspend();
-  $("sound").textContent=on?"Sound on":"Sound off";$("sound").setAttribute("aria-pressed",on);
-};
+// A soft, original ambient welcome tone starts from the invitation-opening tap.
+let ambientStarted=false, ambientContext;
+function startWelcomeSound(){
+  if(ambientStarted) return;
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  if(!AudioCtx) return;
+  try{
+    ambientContext=new AudioCtx();
+    const master=ambientContext.createGain();
+    master.gain.setValueAtTime(0,ambientContext.currentTime);
+    master.gain.linearRampToValueAtTime(0.012,ambientContext.currentTime+2.5);
+    master.connect(ambientContext.destination);
+    [130.81,196,261.63,329.63].forEach((hz,i)=>{
+      const osc=ambientContext.createOscillator();
+      const voice=ambientContext.createGain();
+      osc.type=i===3?"sine":"triangle";
+      osc.frequency.value=hz;
+      voice.gain.value=i===3?.12:.2;
+      osc.connect(voice);voice.connect(master);osc.start();
+    });
+    ambientStarted=true;
+  }catch(e){ /* Audio is optional if the device does not support Web Audio. */ }
+}
 if(!still)for(let i=0;i<8;i++){const p=document.createElement("i");p.className="dust";p.style.left=Math.random()*100+"vw";p.style.animationDelay=-Math.random()*14+"s";document.body.append(p)}
 $("cover").insertAdjacentHTML("afterbegin",'<div class="door l"></div><div class="door r"></div><div class="urdu" lang="ar" dir="rtl" style="font-size:24px">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>');
 $("hero").insertAdjacentHTML("afterbegin",'<svg class="crest" viewBox="0 0 400 130" aria-hidden="true"><path stroke-width="4" d="M12 130V100C12 70 50 74 62 52C80 22 130 40 154 24Q188 18 200 4Q212 18 246 24C270 40 320 22 338 52C350 74 388 70 388 100V130"/></svg>');

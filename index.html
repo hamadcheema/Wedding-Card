@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Usman and Noor-ul-Ain Wedding</title>
-<meta name="claude:search" content="A wedding invitation page with a wax seal opening, hanging marigolds and lanterns, countdown, event cards with maps and calendar links, and RSVP by WhatsApp.">
+<meta name="description" content="A cinematic wedding invitation for Dr. Usman Rafi and Dr. Noor-ul-Ain, with celebration details, event locations, countdown and RSVP.">
+<meta name="claude:search" content="A cinematic wedding invitation for Dr. Usman Rafi and Dr. Noor-ul-Ain, featuring an envelope opening, countdown, event cards with maps and calendar links, and RSVP by WhatsApp.">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=DM+Sans&family=Great+Vibes&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
 <style>
 :root{--em:#06352a;--em2:#0f5541;--gold:#d9b76c;--iv:#fbf6e9}
@@ -394,6 +395,32 @@ input,select{font:inherit}
  #events article,.btn{transition:none!important}
 }
 
+
+/* Targeted fixes: reveal, mobile name wrapping, countdown completion */
+#hero .name{white-space:nowrap;font-size:clamp(34px,10.2vw,88px);max-width:100%}
+#events article.r{
+ opacity:0;
+ transform:translateY(24px);
+ transition:opacity .9s ease,transform .9s ease,box-shadow .45s ease;
+}
+section.in #events article.r{opacity:1;transform:translateY(0)}
+@media(hover:hover){
+ section.in #events article.r:hover{
+  transform:translateY(-6px);
+  box-shadow:0 27px 48px #000b,0 0 22px #d8b15e22;
+ }
+}
+.count-started{
+ margin:0;
+ padding:16px 24px;
+ color:#f0d58f;
+ font:italic clamp(24px,5vw,34px) "Cormorant Garamond",serif;
+ text-shadow:0 0 18px #d8b15e33;
+}
+@media(max-width:400px){
+ #hero .name{font-size:clamp(32px,9.5vw,38px);white-space:nowrap}
+}
+
 </style>
 </head>
 <body class="locked">
@@ -468,10 +495,16 @@ $("seal").onclick=()=>{
   startWelcomeSound();
   $("env").classList.add("open");
   if(!still){for(let i=0;i<8;i++){const p=document.createElement("i");p.className="petal";p.style.left=Math.random()*100+"vw";p.style.animationDelay=Math.random()*9+"s";p.style.scale=.6+Math.random()*.7;document.body.append(p)}}
-  setTimeout(()=>{$("cover").classList.add("gone");document.body.classList.remove("locked");$("main").inert=false;$("hero").classList.add("shown");watch()},still?0:900);
+  setTimeout(()=>{$("cover").classList.add("gone");document.body.classList.remove("locked");$("main").inert=false;$("hero").classList.add("shown");watch()},still?0:1800);
 };
 function tick(){
-  let s=Math.max(0,Math.floor((when-Date.now())/1000));
+  const remaining=when-Date.now();
+  if(remaining<=0){
+    const counter=document.querySelector(".count");
+    if(!counter.dataset.started){counter.dataset.started="true";counter.innerHTML='<p class="count-started">Celebrations have begun</p>';}
+    return;
+  }
+  let s=Math.floor(remaining/1000);
   for(const [id,v] of [["d",s/86400],["h",s%86400/3600],["m",s%3600/60],["s",s%60]]){
     const e=$(id),x=String(Math.floor(v));
     if(e.textContent!==x){e.textContent=x;e.classList.remove("tick");void e.offsetWidth;e.classList.add("tick")}

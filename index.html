@@ -805,6 +805,34 @@ main>section:last-child .sky{opacity:.68}
 @media(max-width:600px){#cover .env{width:min(88vw,360px);height:238px}#cover .env .card{height:205px}#cover .env .seal{top:94px;width:74px;height:74px;left:calc(50% - 37px)}#cover .env.open .card{transform:translateY(-132px) translateZ(32px) rotateX(4deg)}}
 @media(prefers-reduced-motion:reduce){#cover .env,#cover .env .seal{animation:none!important}}
 
+
+/* SILK-STOCK FINISH + REFINED SCROLL */
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+main>section{scroll-margin-top:20px}
+main{position:relative}
+main:before{
+  content:"";position:fixed;inset:0;z-index:1000;pointer-events:none;
+  opacity:.12;mix-blend-mode:soft-light;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(255,248,231,.20) 0,rgba(255,248,231,.20) .45px,transparent .45px,transparent 2.8px),
+    repeating-linear-gradient(90deg,rgba(210,183,145,.13) 0,rgba(210,183,145,.13) .45px,transparent .45px,transparent 3.4px),
+    linear-gradient(112deg,transparent 20%,rgba(255,244,220,.055) 48%,transparent 72%);
+}
+#cover .env .card:after{
+  content:"";position:absolute;inset:7px;z-index:0;pointer-events:none;
+  background:
+    repeating-linear-gradient(0deg,rgba(111,83,55,.035) 0,rgba(111,83,55,.035) .5px,transparent .5px,transparent 3px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0,rgba(255,255,255,.18) .5px,transparent .5px,transparent 4px);
+  opacity:.7;mix-blend-mode:multiply;
+}
+#cover .env .card>*{position:relative;z-index:1}
+@media(max-width:600px){
+  main:before{opacity:.085}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+
 </style>
 </head>
 <body class="locked">

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#073b2d">
+  <meta name="description" content="A beautiful celebration of love — a wedding invitation.">
+  <title>Our Wedding | A Celebration of Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#073b2d;--green2:#0b503d;--gold:#d8b56d;--cream:#f8f4e9;--ink:#18372d;--muted:#66776d}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit}
+    .hero{min-height:100svh;display:grid;place-items:center;padding:28px 18px;background:radial-gradient(ellipse at 50% 0%,#17634b 0,#0a4635 45%,#052b22 100%);color:#fff;position:relative;overflow:hidden;text-align:center}
+    .hero:before,.hero:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #d8b56d55;border-radius:50%;pointer-events:none}
+    .hero:before{top:-220px;left:-150px}.hero:after{bottom:-240px;right:-130px}
+    .ornament{position:absolute;inset:18px;border:1px solid #d8b56d77;pointer-events:none}
+    .ornament:before,.ornament:after{content:"✦";position:absolute;color:var(--gold);font-size:20px}
+    .ornament:before{top:-12px;left:50%;transform:translateX(-50%);background:var(--green);padding:0 12px}
+    .ornament:after{bottom:-12px;left:50%;transform:translateX(-50%);background:var(--green);padding:0 12px}
+    .hero-inner{max-width:760px;position:relative;z-index:1;padding:45px 10px}
+    .bismillah{font-family:"Noto Nastaliq Urdu",serif;color:#efd9a8;font-size:clamp(22px,4vw,30px);margin-bottom:18px}
+    .eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#e4ca91}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}
+    .hero h1{font-size:clamp(44px,9vw,82px);line-height:1.04;margin:20px 0 12px}
+    .amp{font-style:italic;color:var(--gold);font-size:.72em}
+    .intro{color:#e7e9df;line-height:1.8;font-size:15px;max-width:520px;margin:20px auto}
+    .date-line{margin:28px 0 8px;color:#f2dfb6;letter-spacing:.18em;font-size:12px;text-transform:uppercase}
+    .hero-date{font-family:"Playfair Display",serif;font-size:26px;color:white}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:14px 23px;border:1px solid var(--gold);border-radius:2px;text-decoration:none;color:#fff;letter-spacing:.08em;text-transform:uppercase;font-size:11px;margin-top:26px;transition:.25s;background:transparent;cursor:pointer}
+    .btn:hover{background:var(--gold);color:var(--green)}
+    .section{padding:78px 20px;max-width:1050px;margin:auto;text-align:center}
+    .kicker{color:#9b793b;letter-spacing:.24em;text-transform:uppercase;font-size:10px;font-weight:700}
+    .section h2{font-size:clamp(32px,5vw,48px);margin:12px 0 14px;color:var(--green)}
+    .lead{max-width:620px;margin:0 auto;color:var(--muted);line-height:1.8;font-size:14px}
+    .urdu{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;line-height:2.1}
+    .divider{color:#b58b45;font-size:23px;margin:25px 0}
+    .count-wrap{background:var(--green);color:#fff;padding:55px 20px;text-align:center}
+    .count-wrap h2{font-size:34px;margin:0 0 8px}
+    .countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .time{width:86px;padding:17px 8px;border:1px solid #d8b56d88;background:#ffffff08}
+    .time strong{display:block;font:32px "Playfair Display",serif;color:#f0d59b}
+    .time span{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#e1e7df}
+    .events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px;text-align:left}
+    .event{background:#fffdf8;border:1px solid #e6dcc6;padding:27px 24px;position:relative}
+    .event:before{content:"✦";position:absolute;right:18px;top:14px;color:#c49c56}
+    .event .num{font-size:10px;letter-spacing:.18em;color:#a17c3f}
+    .event h3{font-size:27px;color:var(--green);margin:9px 0}
+    .event p{font-size:13px;color:var(--muted);line-height:1.7;margin:5px 0}
+    .event .urdu{color:#866a3d;font-size:17px}
+    .location{background:#efe8d8}
+    .location-card{max-width:680px;margin:30px auto 0;background:#fffdf8;padding:34px 20px;border:1px solid #e0d2b5}
+    .maplink{display:inline-block;margin-top:18px;color:#775a2c;text-decoration:none;border-bottom:1px solid #c6a66a;padding-bottom:4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    .rsvp{background:var(--green);color:white;padding:70px 20px;text-align:center}
+    .rsvp h2{font-size:42px;margin:10px 0}
+    .rsvp p{color:#dce5dd;max-width:540px;margin:0 auto 25px;line-height:1.8;font-size:14px}
+    form{max-width:460px;margin:auto;text-align:left}
+    label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin:14px 0 7px;color:#e8d6ad}
+    input,select{width:100%;padding:13px 12px;border:1px solid #d8b56d88;background:#ffffff0d;color:#fff;font:14px "DM Sans",sans-serif;border-radius:0}
+    select option{color:#18372d}
+    input::placeholder{color:#c3d0c8}
+    .submit{width:100%;margin-top:20px;background:var(--gold);color:var(--green);border:0;font-weight:700}
+    #response{min-height:24px;text-align:center;color:#f0d59b;font-size:13px;margin-top:15px}
+    footer{text-align:center;padding:25px 16px;background:#04271f;color:#b7c8bd;font-size:11px;letter-spacing:.08em}
+    .small-urdu{font-size:15px;color:#e6d2a4;margin-top:9px}
+    @media(max-width:640px){.events{grid-template-columns:1fr}.section{padding:60px 18px}.event{padding:24px 20px}.ornament{inset:12px}.hero-inner{padding:35px 8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="ornament"></div>
+    <div class="hero-inner">
+      <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+      <div class="eyebrow">Together with our families</div>
+      <h1><span id="groomHero">He</span><br><span class="amp">&amp;</span><br><span id="brideHero">She</span></h1>
+      <p class="intro">With grateful hearts and the blessings of our families, we invite you to join us as we begin a beautiful new chapter together.</p>
+      <div class="date-line">Save the date</div>
+      <div class="hero-date" id="heroDate">Tuesday, September 1, 2030</div>
+      <div class="small-urdu urdu">آپ کی شرکت ہمارے لیے باعثِ مسرت ہوگی</div>
+      <a class="btn" href="#celebration">Explore the celebration <span>↓</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="kicker">A blessed beginning</div>
+      <h2>Two hearts, one beautiful journey</h2>
+      <p class="lead">A day made more meaningful by the people we love. We would be honoured to celebrate this special occasion with you.</p>
+      <div class="divider">✧ ❦ ✧</div>
+      <p class="urdu" lang="ur">دو دل، ایک خوبصورت سفر — اس خوشی کے موقع پر آپ کی آمد ہمارے لیے اعزاز ہوگی۔</p>
+    </section>
+    <section class="count-wrap">
+      <div class="kicker">The big day is getting closer</div>
+      <h2>Counting down to forever</h2>
+      <p class="urdu" lang="ur">ہماری خوشیوں کے دن تک باقی وقت</p>
+      <div class="countdown" aria-live="polite">
+        <div class="time"><strong id="days">000</strong><span>Days</span></div>
+        <div class="time"><strong id="hours">00</strong><span>Hours</span></div>
+        <div class="time"><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div class="time"><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+    <section class="section" id="celebration">
+      <div class="kicker">Please join us</div>
+      <h2>Wedding celebrations</h2>
+      <p class="lead">Four beautiful occasions, one unforgettable celebration. Event timings and venues can be added once confirmed.</p>
+      <div class="events">
+        <article class="event"><div class="num">01 · CELEBRATION</div><h3>Mehndi</h3><p class="urdu" lang="ur">مہندی</p><p>Date &amp; time: To be announced</p><p>Venue: To be announced</p></article>
+        <article class="event"><div class="num">02 · BLESSING</div><h3>Nikah</h3><p class="urdu" lang="ur">نکاح</p><p>Date &amp; time: To be announced</p><p>Venue: To be announced</p></article>
+        <article class="event"><div class="num">03 · THE WEDDING</div><h3>Barat</h3><p class="urdu" lang="ur">بارات</p><p>Date &amp; time: To be announced</p><p>Venue: To be announced</p></article>
+        <article class="event"><div class="num">04 · RECEPTION</div><h3>Walima</h3><p class="urdu" lang="ur">ولیمہ</p><p>Date &amp; time: To be announced</p><p>Venue: To be announced</p></article>
+      </div>
+    </section>
+    <section class="location section">
+      <div class="kicker">Find your way</div>
+      <h2>Sheikhupura, Pakistan</h2>
+      <p class="lead">We look forward to welcoming you. The exact venue and directions will be shared soon.</p>
+      <div class="location-card">
+        <div class="divider">⌖</div>
+        <h3 style="font-size:25px;color:var(--green);margin:0">Our celebration location</h3>
+        <p class="lead" style="margin-top:10px">Sheikhupura, Punjab, Pakistan</p>
+        <a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Sheikhupura%2C%20Pakistan">View city on Google Maps ↗</a>
+      </div>
+    </section>
+    <section class="rsvp" id="rsvp">
+      <div class="kicker">Kindly respond</div>
+      <h2>Will you join us?</h2>
+      <p>Please let us know if you can celebrate with us. This preview form shows a confirmation on this device; connect an RSVP service before publishing if you want responses delivered to you.</p>
+      <form id="rsvpForm">
+        <label for="guest">Your name</label><input id="guest" name="guest" placeholder="Enter your name" required>
+        <label for="attendance">Your response</label>
+        <select id="attendance" name="attendance" required><option value="">Please select</option><option>Joyfully accepts</option><option>Regretfully declines</option></select>
+        <button class="btn submit" type="submit">Send response</button><div id="response" role="status"></div>
+      </form>
+      <p class="urdu" lang="ur" style="margin-top:28px">آپ کی دعاؤں اور شرکت کے منتظر</p>
+    </section>
+  </main>
+  <footer>MADE WITH LOVE · <span id="footerNames">HE &amp; SHE</span> · 2030</footer>
+  <script>
+    // Personalize names/date here, or update the constants below.
+    const CONFIG = { groom: "he", bride: "she", date: "2030-09-01T18:00:00" };
+    const titleCase = s => s.replace(/\b\w/g, c => c.toUpperCase());
+    document.getElementById("groomHero").textContent = titleCase(CONFIG.groom);
+    document.getElementById("brideHero").textContent = titleCase(CONFIG.bride);
+    document.getElementById("footerNames").textContent = `${CONFIG.groom.toUpperCase()} & ${CONFIG.bride.toUpperCase()}`;
+    const weddingDate = new Date(CONFIG.date);
+    document.getElementById("heroDate").textContent = new Intl.DateTimeFormat("en", {weekday:"long",year:"numeric",month:"long",day:"numeric"}).format(weddingDate);
+    function tick(){
+      let diff = Math.max(0, weddingDate.getTime() - Date.now());
+      const d = Math.floor(diff / 86400000); diff %= 86400000;
+      const h = Math.floor(diff / 3600000); diff %= 3600000;
+      const m = Math.floor(diff / 60000); const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById("days").textContent = String(d).padStart(3,"0");
+      document.getElementById("hours").textContent = String(h).padStart(2,"0");
+      document.getElementById("minutes").textContent = String(m).padStart(2,"0");
+      document.getElementById("seconds").textContent = String(s).padStart(2,"0");
+    }
+    tick(); setInterval(tick,1000);
+    document.getElementById("rsvpForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const guest = document.getElementById("guest").value.trim();
+      const attendance = document.getElementById("attendance").value;
+      document.getElementById("response").textContent = `Thank you, ${guest}. Your response: ${attendance}.`;
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
